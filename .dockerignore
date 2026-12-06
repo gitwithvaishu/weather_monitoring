@@ -1,0 +1,29 @@
+
+# Python virtual environments
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Environment files
+.env
+*.env
+
+# Git
+.git/
+.gitignore
+
+# IDE
+.vscode/
+.idea/
+
+# Node modules, if present
+node_modules/
+
+# Python cache
+.pytest_cache/
+.mypy_cache/
+
+# OS files
+.DS_Store
+Thumbs.db

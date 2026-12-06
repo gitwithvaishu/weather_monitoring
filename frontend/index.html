@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Weather & Environment Monitor</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <header class="header">
+
+        <div>
+            <h1>Weather Monitor</h1>
+            <p>Environment Monitoring System</p>
+        </div>
+
+        <div class="connection">
+            <span id="statusDot" class="status-dot offline"></span>
+            <span id="deviceStatus">Connecting...</span>
+        </div>
+
+    </header>
+
+
+    <main class="container">
+
+        <section class="welcome">
+
+            <div>
+                <h2>Environment Overview</h2>
+                <p>Monitor temperature and humidity in real time.</p>
+            </div>
+
+            <div class="source">
+                <span>Data source:</span>
+                <strong id="dataSource">Waiting...</strong>
+            </div>
+
+        </section>
+
+
+        <!-- Sensor Cards -->
+
+        <section class="sensor-cards">
+
+            <div class="sensor-card temperature-card">
+
+                <div class="card-heading">
+                    <span>Temperature</span>
+                    <span class="sensor-icon">🌡️</span>
+                </div>
+
+                <h2>
+                    <span id="temperature">--</span>
+                    <small>°C</small>
+                </h2>
+
+                <p>Current temperature</p>
+
+            </div>
+
+
+            <div class="sensor-card humidity-card">
+
+                <div class="card-heading">
+                    <span>Humidity</span>
+                    <span class="sensor-icon">💧</span>
+                </div>
+
+                <h2>
+                    <span id="humidity">--</span>
+                    <small>%</small>
+                </h2>
+
+                <p>Relative humidity</p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Charts -->
+
+        <section class="charts-section">
+
+            <div class="chart-card">
+
+                <div class="chart-heading">
+                    <h3>Temperature History</h3>
+                    <span>°C</span>
+                </div>
+
+                <canvas id="temperatureChart"></canvas>
+
+            </div>
+
+
+            <div class="chart-card">
+
+                <div class="chart-heading">
+                    <h3>Humidity History</h3>
+                    <span>%</span>
+                </div>
+
+                <canvas id="humidityChart"></canvas>
+
+            </div>
+
+        </section>
+
+
+        <!-- Last Updated -->
+
+        <section class="last-updated">
+
+            <p>Last updated</p>
+
+            <strong id="lastUpdated">Waiting for data...</strong>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        <p>Weather & Environment Monitoring System | ESP32 IoT Project</p>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
